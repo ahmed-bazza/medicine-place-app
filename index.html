@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dr Bazza Clinic Handouts</title>
+<style>
+  :root {
+    --navy: #082f5b;
+    --teal: #0b928f;
+    --gold: #c7a15c;
+    --ink: #172033;
+    --muted: #607086;
+    --paper: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 32px;
+    font-family: Aptos, "Segoe UI", Arial, sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(circle at 18% 12%, rgba(199,161,92,0.16), transparent 26%),
+      radial-gradient(circle at 82% 8%, rgba(11,146,143,0.12), transparent 24%),
+      linear-gradient(145deg, #eef4f7 0%, #ffffff 48%, #f4f7f8 100%);
+  }
+  main {
+    max-width: 980px;
+    margin: 0 auto;
+    background: rgba(255,255,255,0.94);
+    border: 1px solid rgba(199,161,92,0.40);
+    border-radius: 28px;
+    box-shadow: 0 24px 60px rgba(8,47,91,0.12);
+    overflow: hidden;
+  }
+  header {
+    padding: 32px;
+    background: linear-gradient(180deg, #ffffff 0%, #fff8ea 100%);
+    border-top: 4px solid var(--gold);
+    border-bottom: 1px solid rgba(199,161,92,0.45);
+  }
+  .eyebrow {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.20em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  h1 {
+    margin: 0;
+    color: var(--navy);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(34px, 5vw, 54px);
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+  .subtitle {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 18px;
+  }
+  section { padding: 32px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+  a.card {
+    display: block;
+    min-height: 210px;
+    padding: 26px;
+    border: 1px solid rgba(8,47,91,0.12);
+    border-radius: 24px;
+    background: linear-gradient(180deg, #ffffff 0%, #fbfcfd 100%);
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 14px 34px rgba(8,47,91,0.07);
+  }
+  a.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 42px rgba(8,47,91,0.12);
+  }
+  .card h2 {
+    margin: 0 0 12px;
+    color: var(--navy);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+  }
+  .card p {
+    margin: 6px 0;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  .action {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    color: #fff;
+    background: linear-gradient(135deg, var(--navy), var(--teal));
+    font-weight: 800;
+  }
+  footer {
+    padding: 18px 32px 24px;
+    color: var(--muted);
+    font-size: 13px;
+    border-top: 1px solid rgba(199,161,92,0.28);
+  }
+  @media (max-width: 760px) {
+    body { padding: 16px; }
+    .grid { grid-template-columns: 1fr; }
+    header, section, footer { padding-left: 22px; padding-right: 22px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Dr Bazza · Patient Handouts</div>
+    <h1>Clinic Handouts</h1>
+    <p class="subtitle">Print-first luxury handout templates with repeating print headers and footers.</p>
+  </header>
+  <section>
+    <div class="grid">
+      <a class="card" href="medicine-place.html">
+        <h2>Medicine Place</h2>
+        <p>5809-118 Ave<br>Edmonton, AB T5W 1E5</p>
+        <p>P: 780-784-3282 · F: 780-784-3281</p>
+        <span class="action">Open handout</span>
+      </a>
+      <a class="card" href="oya-hermitage.html">
+        <h2>OYA Hermitage Clinic</h2>
+        <p>12719 Victoria Trail NW<br>Edmonton, AB T5A 4J4</p>
+        <p>P: 825-600-5902 · F: 825-600-5926</p>
+        <span class="action">Open handout</span>
+      </a>
+    </div>
+  </section>
+  <footer>
+    drbazza.ca · Static GitHub Pages package
+  </footer>
+</main>
+</body>
+</html>
